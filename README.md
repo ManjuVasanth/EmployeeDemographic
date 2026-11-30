@@ -66,7 +66,7 @@ The integration follows a structured pipeline executed as an outbound orchestrat
 * A published Workday Custom Report configured as Report-as-a-Service (RaaS) with JSON output enabled.
 
 ### Deployment & Configuration
-1. **Import Project**: Deploy the `employeedemographicv2` folder into your Workday Orchestrate environment / Studio project workspace.
+1. **Import Project**: Deploy the `employeedemographicv2` folder into your Workday Orchestrate builder workspace.
 2. **Credential Binding**: Verify that `_DEFAULT_WORKDAY_CREDENTIAL` is correctly mapped in your environment parameters.
 3. **Report Mapping**: Ensure the RaaS report output JSON schema matches the expected attributes (`employeeId`, `legalFirstName`, `legalLastName`, `workEmail`).
 
